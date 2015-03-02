@@ -27,6 +27,18 @@ Now start making calls:
         }
     });
 
+Add pagination :
+
+    var pagination = { page: 1, per_page : 12};
+    gUsers.find( pagination, function(err, res, result){
+        if(!err && res.statusCode == 200 ){
+          for( var i = 0; i < result.length; i++){
+            console.log( result[i]);
+          }
+        }
+    });
+
+
 #### Get a single user
 
 -  by user id
@@ -46,6 +58,7 @@ Now start making calls:
             console.log( result[0]);
           }
         });
+
 
 #### Create new user
 
