@@ -32,20 +32,20 @@ Now start making calls:
 -  by user id
 
 
-      gUsers.find( uid, function(err, res, result){
-        if(!err && res.statusCode == 200 ){
-          console.log( result);
-        }
-      });
+        gUsers.find( uid, function(err, res, result){
+          if(!err && res.statusCode == 200 ){
+            console.log( result);
+          }
+        });
 
 -  by username or email
 
 
-      gUsers.find( email, function(err, res, result){
-        if(!err && res.statusCode == 200 ){
-          console.log( result[0]);
-        }
-      });
+        gUsers.find( email, function(err, res, result){
+          if(!err && res.statusCode == 200 ){
+            console.log( result[0]);
+          }
+        });
 
 #### Create new user
 
@@ -142,7 +142,7 @@ for a user:   GITLAB NOT SUPPORTED YET
 #### Add SSH key
 
 
-##### Creates a new key owned by the currently authenticated user.
+##### - Creates a new key owned by the currently authenticated user.
 
     var newKeyObj = {
          "key": "ssh-dss AAAAB3NzaC1kc3MAAACBAMLrhYgI3atfrSD6KDas1b/3n6R/HP+bLaHHX6oh+L1vg31mdUqK0Ac/NjZoQunavoyzqdPYhFz9zzOezCrZKjuJDS3NRK9rspvjgM0xYR4d47oNZbdZbwkI4cTv/gcMlquRy0OvpfIvJtjtaJWMwTLtM5VhRusRuUlpH99UUVeXAAAAFQCVyX+92hBEjInEKL0v13c/egDCTQAAAIEAvFdWGq0ccOPbw4f/F8LpZqvWDydAcpXHV3thwb7WkFfppvm4SZte0zds1FJ+Hr8Xzzc5zMHe6J4Nlay/rP4ewmIW7iFKNBEYb/yWa+ceLrs+TfR672TaAgO6o7iSRofEq5YLdwgrwkMmIawa21FrZ2D9SPao/IwvENzk/xcHu7YAAACAQFXQH6HQnxOrw4dqf0NqeKy1tfIPxYYUZhPJfo9O0AmBW2S36pD2l14kS89fvz6Y1g8gN/FwFnRncMzlLY/hX70FSc/3hKBSbH6C6j8hwlgFKfizav21eS358JJz93leOakJZnGb8XlWvz1UJbwCsnR2VEY8Dz90uIk1l/UqHkA= loic@call",
@@ -167,7 +167,7 @@ If an error occurs a 400 Bad Request is returned with a message(`result`) explai
       }
     }
 
-##### Create new key owned by specified user
+##### - Create new key owned by specified user
 
 >  Only administrators can do this.
 
@@ -202,4 +202,3 @@ If an error occurs a 400 Bad Request is returned with a message(`result`) explai
         console.log( "deleted successfully");
       }
     });
-    
