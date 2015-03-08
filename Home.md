@@ -15,10 +15,10 @@ Currently implemented resources are:
 #### Resources
 
 - [Users](http://doc.gitlab.com/ce/api/users.html)
-- Session
-- Projects
+- [Session](http://doc.gitlab.com/ce/api/session.html)
+- [Projects](http://doc.gitlab.com/ce/api/projects.html)
 - Project Snippets
-- Repositories
+- [Repositories](http://doc.gitlab.com/ce/api/repositories.html)
 - Repository Files
 - Commits
 - Branches
@@ -29,4 +29,4 @@ Currently implemented resources are:
 - Notes (comments)
 - Deploy Keys
 - System Hooks
-- Groups
+- [Groups](http://doc.gitlab.com/ce/api/groups.html)
